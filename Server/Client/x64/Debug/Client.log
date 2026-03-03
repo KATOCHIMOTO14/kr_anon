@@ -1,0 +1,3 @@
+﻿  Client.cpp
+C:\Users\User\Desktop\Server\Client\Client.cpp(30,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Client.vcxproj -> C:\Users\User\Desktop\Server\x64\Debug\Client.exe

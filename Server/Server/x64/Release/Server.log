@@ -1,0 +1,8 @@
+﻿  Server.cpp
+C:\Users\User\Desktop\Server\Server\Server.cpp(62,10): warning C4101: key: неиспользованная локальная переменная
+  Создание кода
+  1 of 16 functions ( 6.2%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  Server.vcxproj -> C:\Users\User\Desktop\Server\x64\Release\Server.exe
